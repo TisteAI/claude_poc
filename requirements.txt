@@ -1,6 +1,6 @@
 # Core dependencies
 click>=8.1.0
-pyyaml>=6.0
+pyyaml>=6.0.3
 python-dateutil>=2.8.0
 
 # Optional external tool integrations
